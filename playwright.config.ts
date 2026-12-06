@@ -15,7 +15,7 @@ export default defineConfig({
   use: {
     baseURL: process.env.BASE_URL,
     testIdAttribute: 'data-test',
-    trace: 'retain-on-failure',
+    trace: 'on-first-retry',
   },
 
   projects: [
