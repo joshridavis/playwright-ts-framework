@@ -31,13 +31,13 @@ export class InventoryPage{
         this.backpackPrice = page.getByTestId('inventory-item-price').first();
         this.backpackRemove = page.getByTestId('remove-sauce-labs-backpack');
         this.shoppingCartItems = page.getByTestId('shopping-cart-badge');
-        this.hamburger = page.getByTestId('open-menu');
+        this.hamburger = page.getByRole('button', { name: 'Open Menu' });
         this.hamburgerAllItems = page.getByTestId('inventory-sidebar-link');
         this.hamburgerDynamicCatalog = page.getByTestId('dynamic-catalog-sidebar-link');
         this.hamburgerAbout = page.getByTestId('about-sidebar-link');
         this.hamburgerLogout = page.getByTestId('logout-sidebar-link');
         this.hamburgerResetAppState = page.getByTestId('reset-sidebar-link');
-        this.hamburgerClose = page.getByTestId('close-menu');
+        this.hamburgerClose = page.getByRole('button', { name: 'Close Menu' });
         this.backpackTitleTxt = 'Sauce Labs Backpack';
         this.backpackDescriptionTxt = 'carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection.';
         this.backpackPriceTxt = '$29.99';
